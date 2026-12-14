@@ -24,7 +24,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173`. For deployment, set `VITE_API_URL` to the public backend URL before running the frontend build, for example `https://api.example.com/api`; Vite embeds this value at build time.
+Open `http://localhost:5173`. Local frontend development automatically uses port `8000` on the same hostname. For deployment, set `VITE_API_URL` to the public backend URL before running the frontend build, for example `https://api.example.com/api`; Vite embeds this value at build time.
 
 ## Endpoints
 
